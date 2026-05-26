@@ -339,11 +339,11 @@ function pageTemplate({ title, description, keywords, bodyHtml, canonicalPath, c
     <meta name="description" content="${escapeHtml(description)}" />
     <meta name="keywords" content="${escapeHtml(keywords.join(","))}" />
     <link rel="canonical" href="${siteUrl}${canonicalPath}" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <header class="article-topbar">
-      <a class="brand" href="../index.html" aria-label="${siteName} 首页">
+      <a class="brand" href="/" aria-label="${siteName} 首页">
         <span class="brand-mark">AI</span>
         <span>
           <strong>${siteName}</strong>
@@ -351,12 +351,12 @@ function pageTemplate({ title, description, keywords, bodyHtml, canonicalPath, c
         </span>
       </a>
       <nav class="top-actions" aria-label="文章导航">
-        <a class="nav-link" href="../index.html">工具库</a>
-        <a class="nav-link" href="index.html">AI 文章</a>
+        <a class="nav-link" href="/">工具库</a>
+        <a class="nav-link" href="/articles">AI 文章</a>
       </nav>
     </header>
     <main class="article-shell">
-      <div class="breadcrumb"><a href="../index.html">首页</a><span>/</span><a href="index.html">AI 工具文章</a><span>/</span><span>${escapeHtml(category)}</span></div>
+      <div class="breadcrumb"><a href="/">首页</a><span>/</span><a href="/articles">AI 工具文章</a><span>/</span><span>${escapeHtml(category)}</span></div>
       <article class="article-page">
         <div class="article-meta">
           <span>${escapeHtml(category)}</span>
@@ -368,7 +368,7 @@ function pageTemplate({ title, description, keywords, bodyHtml, canonicalPath, c
       <section class="article-related">
         <h2>继续发现 AI 工具</h2>
         <p>回到文章列表查看更多 AI 工具选型、使用教程和效率提升方法。</p>
-        <a class="ghost-button" href="index.html">查看全部文章</a>
+        <a class="ghost-button" href="/articles">查看全部文章</a>
       </section>
     </main>
   </body>
@@ -404,11 +404,11 @@ function listPageTemplate(items) {
     <meta name="description" content="浏览100篇AI工具文章，覆盖AI写作工具、AI绘画工具、AI编程工具、AI营销工具、AI办公工具等SEO友好内容。" />
     <meta name="keywords" content="AI工具文章,AI工具教程,AI工具推荐,AI写作工具,AI绘画工具,AI编程工具" />
     <link rel="canonical" href="${siteUrl}/articles/" />
-    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <header class="article-topbar">
-      <a class="brand" href="../index.html" aria-label="${siteName} 首页">
+      <a class="brand" href="/" aria-label="${siteName} 首页">
         <span class="brand-mark">AI</span>
         <span>
           <strong>${siteName}</strong>
@@ -416,8 +416,8 @@ function listPageTemplate(items) {
         </span>
       </a>
       <nav class="top-actions" aria-label="文章导航">
-        <a class="nav-link" href="../index.html">工具库</a>
-        <a class="nav-link" href="index.html">AI 文章</a>
+        <a class="nav-link" href="/">工具库</a>
+        <a class="nav-link" href="/articles">AI 文章</a>
       </nav>
     </header>
     <main class="articles-page">
@@ -451,11 +451,11 @@ function listPageTemplate(items) {
 function cardsForItem(item) {
   return `<article class="article-card" data-category="${escapeHtml(item.category)}">
     <span>${escapeHtml(item.category)}</span>
-    <h3><a href="${item.slug}.html">${escapeHtml(item.title)}</a></h3>
+    <h3><a href="/articles/${item.slug}">${escapeHtml(item.title)}</a></h3>
     <p>${escapeHtml(item.description)}</p>
     <div class="article-card-footer">
       <small>${item.readingTime} 分钟阅读</small>
-      <a href="${item.slug}.html">阅读全文</a>
+      <a href="/articles/${item.slug}">阅读全文</a>
     </div>
   </article>`;
 }
