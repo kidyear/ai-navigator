@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="一个简洁浅色调的 AI 工具导航网站模板，支持分类、搜索、精选工具和广告位。"
+    />
+    <title>AI Navigator | AI 工具导航</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="topbar" aria-label="主导航">
+        <a class="brand" href="#" aria-label="AI Navigator 首页">
+          <span class="brand-mark">AI</span>
+          <span>
+            <strong>AI Navigator</strong>
+            <small>工具导航</small>
+          </span>
+        </a>
+
+        <div class="top-actions">
+          <a href="#tools" class="nav-link">工具库</a>
+          <a href="#ads" class="nav-link">广告位</a>
+          <a href="mailto:hello@example.com" class="submit-link">提交工具</a>
+        </div>
+      </nav>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">精选 · 分类 · 快速检索</p>
+          <h1 id="hero-title">找到合适的 AI 工具，少绕一点路。</h1>
+          <p class="hero-text">
+            面向创作者、开发者、运营和团队的 AI 工具导航模板。内置分类筛选、关键词搜索、精选推荐和广告位，复制工具数据即可扩展。
+          </p>
+          <div class="search-panel" role="search">
+            <label class="sr-only" for="searchInput">搜索 AI 工具</label>
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img">
+                <path
+                  d="M10.8 18.1a7.3 7.3 0 1 1 5.2-2.2l3.6 3.6-1.5 1.5-3.6-3.6a7.2 7.2 0 0 1-3.7.7Zm0-2.2a5.1 5.1 0 1 0 0-10.2 5.1 5.1 0 0 0 0 10.2Z"
+                />
+              </svg>
+            </span>
+            <input id="searchInput" type="search" placeholder="搜索工具、标签或用途..." autocomplete="off" />
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="今日推荐">
+          <span class="card-kicker">Today Pick</span>
+          <h2 id="featuredName">ChatGPT</h2>
+          <p id="featuredDesc">通用型 AI 助手，适合写作、编程、分析和创意协作。</p>
+          <a id="featuredLink" class="ghost-button" href="https://chat.openai.com/" target="_blank" rel="noreferrer">
+            访问工具
+          </a>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="stats-band" aria-label="站点数据">
+        <div>
+          <strong id="toolCount">0</strong>
+          <span>收录工具</span>
+        </div>
+        <div>
+          <strong id="categoryCount">0</strong>
+          <span>分类频道</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>广告位</span>
+        </div>
+      </section>
+
+      <section id="ads" class="ad-strip" aria-label="顶部广告位">
+        <div class="ad-slot ad-slot-wide">
+          <span>广告位 A</span>
+          <strong>728 × 90 横幅</strong>
+          <small>适合品牌曝光、活动推广、工具首发</small>
+        </div>
+      </section>
+
+      <section class="content-shell" id="tools">
+        <aside class="sidebar" aria-label="工具分类">
+          <div class="sidebar-heading">
+            <span>分类</span>
+            <button id="clearFilter" type="button">重置</button>
+          </div>
+          <div id="categoryList" class="category-list"></div>
+
+          <div class="ad-slot ad-slot-side">
+            <span>广告位 B</span>
+            <strong>300 × 250</strong>
+            <small>侧边栏固定展示</small>
+          </div>
+        </aside>
+
+        <section class="tool-section" aria-labelledby="section-title">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">AI Tools</p>
+              <h2 id="section-title">工具库</h2>
+            </div>
+            <div class="sort-control">
+              <label for="sortSelect">排序</label>
+              <select id="sortSelect">
+                <option value="featured">精选优先</option>
+                <option value="name">名称 A-Z</option>
+                <option value="category">分类</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="activeFilter" class="active-filter" aria-live="polite">显示全部工具</div>
+          <div id="toolGrid" class="tool-grid"></div>
+          <p id="emptyState" class="empty-state" hidden>没有找到匹配的工具，换个关键词试试。</p>
+
+          <div class="ad-slot ad-slot-inline">
+            <span>广告位 C</span>
+            <strong>列表中部广告</strong>
+            <small>可替换为联盟广告、赞助工具或活动卡片</small>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 AI Navigator. Built for fast discovery.</p>
+      <a href="mailto:hello@example.com">商务合作 / 收录申请</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
