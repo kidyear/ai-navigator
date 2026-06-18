@@ -54,6 +54,15 @@ const tools = [
     color: "#24292f",
   },
   {
+    name: "Roblox GUI Maker",
+    category: "编程开发",
+    description: "免费的 Roblox GUI 生成工具，适合规划 ScreenGui 界面、按钮面板和 Lua 可用的 UI 组件。",
+    tags: ["Roblox", "GUI", "Lua"],
+    url: "https://robloxguimaker.dev/",
+    featured: false,
+    color: "#00a2ff",
+  },
+  {
     name: "Perplexity",
     category: "搜索研究",
     description: "带引用来源的 AI 搜索与问答工具，适合资料检索和快速调研。",
